@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-28_11-54",
-  "generated_at": "2026-11-28T11:54:48Z",
+  "version": "2026-11-29_12-04",
+  "generated_at": "2026-11-29T12:04:10Z",
   "base_url": "https://raw.githubusercontent.com/OLAF74/splify2-lists/main/lists",
   "categories": [
     {
@@ -84,14 +84,14 @@
       "id": "geoip-antifilter-community",
       "name_ru": "geoip:antifilter-community",
       "file": "geoip-antifilter-community.lst",
-      "count": 929,
+      "count": 936,
       "default_on": false
     },
     {
       "id": "geoip-antifilter",
       "name_ru": "geoip:antifilter",
       "file": "geoip-antifilter.lst",
-      "count": 12320,
+      "count": 12532,
       "default_on": false
     },
     {
@@ -7304,7 +7304,7 @@
       "id": "geosite-category-entertainment",
       "name_ru": "geosite:category-entertainment",
       "file": "geosite-category-entertainment.lst",
-      "count": 2098,
+      "count": 2099,
       "default_on": false,
       "kind": "domains"
     },
@@ -7360,7 +7360,7 @@
       "id": "geosite-category-games",
       "name_ru": "geosite:category-games",
       "file": "geosite-category-games.lst",
-      "count": 1103,
+      "count": 1104,
       "default_on": false,
       "kind": "domains"
     },
@@ -7392,7 +7392,7 @@
       "id": "geosite-category-ip-geo-detect",
       "name_ru": "geosite:category-ip-geo-detect",
       "file": "geosite-category-ip-geo-detect.lst",
-      "count": 1634,
+      "count": 1655,
       "default_on": false,
       "kind": "domains"
     },
@@ -7560,7 +7560,7 @@
       "id": "geosite-category-public-tracker",
       "name_ru": "geosite:category-public-tracker",
       "file": "geosite-category-public-tracker.lst",
-      "count": 426,
+      "count": 545,
       "default_on": false,
       "kind": "domains"
     },
@@ -14784,7 +14784,7 @@
       "id": "geosite-snk",
       "name_ru": "geosite:snk",
       "file": "geosite-snk.lst",
-      "count": 3,
+      "count": 4,
       "default_on": false,
       "kind": "domains"
     },
