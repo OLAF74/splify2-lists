@@ -1,9 +1,11 @@
 # name: geosite:category-ai
 agentclientprotocol.com
 ai.google.dev
+ai.meta.com
 ai.studio
 aicode.googleapis.com
 aida.googleapis.com
+aidemos.meta.com
 aisandbox-pa.googleapis.com
 aistudio.google.com
 alkalicore-pa.clients6.google.com
@@ -135,6 +137,7 @@ labs.google.com
 labstailwind.pa.googleapis.com
 langchain.com
 liveperson.net
+llama.com
 lmstudio.ai
 lovart.ai
 lpsnmedia.net
@@ -211,6 +214,7 @@ trae.ai
 tripo3d.ai
 turn.livekit.cloud
 typesafe.ai
+vibes.ai
 webchannel-alkalimakersuite-pa.clients6.google.com
 webpubsub.azure.com
 windsurf.build
