@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08_14-34",
-  "generated_at": "2026-12-08T14:34:54Z",
+  "version": "2026-12-09_16-55",
+  "generated_at": "2026-12-09T16:55:14Z",
   "base_url": "https://raw.githubusercontent.com/OLAF74/splify2-lists/main/lists",
   "categories": [
     {
@@ -70,7 +70,7 @@
       "id": "geoip-amazon",
       "name_ru": "geoip:amazon",
       "file": "geoip-amazon.lst",
-      "count": 1761,
+      "count": 1763,
       "default_on": false
     },
     {
@@ -84,14 +84,14 @@
       "id": "geoip-antifilter-community",
       "name_ru": "geoip:antifilter-community",
       "file": "geoip-antifilter-community.lst",
-      "count": 910,
+      "count": 919,
       "default_on": false
     },
     {
       "id": "geoip-antifilter",
       "name_ru": "geoip:antifilter",
       "file": "geoip-antifilter.lst",
-      "count": 13256,
+      "count": 13347,
       "default_on": false
     },
     {
@@ -427,7 +427,7 @@
       "id": "geoip-cloudflare",
       "name_ru": "geoip:cloudflare",
       "file": "geoip-cloudflare.lst",
-      "count": 859,
+      "count": 863,
       "default_on": false
     },
     {
@@ -462,7 +462,7 @@
       "id": "geoip-constant",
       "name_ru": "geoip:constant",
       "file": "geoip-constant.lst",
-      "count": 874,
+      "count": 879,
       "default_on": false
     },
     {
@@ -525,7 +525,7 @@
       "id": "geoip-datacamp",
       "name_ru": "geoip:datacamp",
       "file": "geoip-datacamp.lst",
-      "count": 2895,
+      "count": 2920,
       "default_on": false
     },
     {
@@ -854,7 +854,7 @@
       "id": "geoip-gthost",
       "name_ru": "geoip:gthost",
       "file": "geoip-gthost.lst",
-      "count": 254,
+      "count": 252,
       "default_on": false
     },
     {
@@ -1470,14 +1470,14 @@
       "id": "geoip-oracle",
       "name_ru": "geoip:oracle",
       "file": "geoip-oracle.lst",
-      "count": 1453,
+      "count": 1455,
       "default_on": false
     },
     {
       "id": "geoip-ovh",
       "name_ru": "geoip:ovh",
       "file": "geoip-ovh.lst",
-      "count": 667,
+      "count": 668,
       "default_on": false
     },
     {
@@ -2850,7 +2850,7 @@
       "id": "svc_geoip-constant",
       "name_ru": "geoip:constant",
       "file": "geoip-constant.lst",
-      "count": 1492,
+      "count": 1374,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3136,7 +3136,7 @@
       "id": "svc_geoip-fastly",
       "name_ru": "geoip:fastly",
       "file": "geoip-fastly.lst",
-      "count": 39,
+      "count": 38,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3433,7 +3433,7 @@
       "id": "svc_geoip-gthost",
       "name_ru": "geoip:gthost",
       "file": "geoip-gthost.lst",
-      "count": 16,
+      "count": 15,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4412,7 +4412,7 @@
       "id": "svc_geoip-ovh",
       "name_ru": "geoip:ovh",
       "file": "geoip-ovh.lst",
-      "count": 16,
+      "count": 17,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -7064,7 +7064,7 @@
       "id": "geosite-category-ai-chat",
       "name_ru": "geosite:category-ai-chat",
       "file": "geosite-category-ai-chat.lst",
-      "count": 228,
+      "count": 230,
       "default_on": false,
       "kind": "domains"
     },
@@ -7080,7 +7080,7 @@
       "id": "geosite-category-ai",
       "name_ru": "geosite:category-ai",
       "file": "geosite-category-ai.lst",
-      "count": 228,
+      "count": 230,
       "default_on": false,
       "kind": "domains"
     },
@@ -7496,7 +7496,7 @@
       "id": "geosite-category-ntp",
       "name_ru": "geosite:category-ntp",
       "file": "geosite-category-ntp.lst",
-      "count": 112,
+      "count": 114,
       "default_on": false,
       "kind": "domains"
     },
