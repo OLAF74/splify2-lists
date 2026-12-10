@@ -3,13 +3,9 @@ ats1.e-timing.ne.jp
 clock.isc.org
 cn.pool.ntp.org
 izattime.qcomgeo2.com
-ntp-b.nist.gov
-ntp-c.colorado.edu
-ntp-d.nist.gov
 ntp-os01.ocn.ad.jp
 ntp-tk01.ocn.ad.jp
 ntp-tk02.ocn.ad.jp
-ntp-wwv.nist.gov
 ntp.aliyun.com
 ntp.dnsbalance.ring.gr.jp
 ntp.fiord.ru
@@ -107,9 +103,5 @@ time3.google.com
 time4.facebook.com
 time4.google.com
 time5.facebook.com
-ut1-time.colorado.edu
 ut1-wwv.nist.gov
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
 xtratime.qcomgeo2.com
