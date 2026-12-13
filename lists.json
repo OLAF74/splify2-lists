@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-12_18-25",
-  "generated_at": "2026-12-12T18:25:04Z",
+  "version": "2026-12-13_17-55",
+  "generated_at": "2026-12-13T17:55:07Z",
   "base_url": "https://raw.githubusercontent.com/OLAF74/splify2-lists/main/lists",
   "categories": [
     {
@@ -70,7 +70,7 @@
       "id": "geoip-amazon",
       "name_ru": "geoip:amazon",
       "file": "geoip-amazon.lst",
-      "count": 1765,
+      "count": 1764,
       "default_on": false
     },
     {
@@ -84,14 +84,14 @@
       "id": "geoip-antifilter-community",
       "name_ru": "geoip:antifilter-community",
       "file": "geoip-antifilter-community.lst",
-      "count": 904,
+      "count": 917,
       "default_on": false
     },
     {
       "id": "geoip-antifilter",
       "name_ru": "geoip:antifilter",
       "file": "geoip-antifilter.lst",
-      "count": 10986,
+      "count": 11058,
       "default_on": false
     },
     {
@@ -378,7 +378,7 @@
       "id": "geoip-cdn77",
       "name_ru": "geoip:cdn77",
       "file": "geoip-cdn77.lst",
-      "count": 199,
+      "count": 200,
       "default_on": false
     },
     {
@@ -427,7 +427,7 @@
       "id": "geoip-cloudflare",
       "name_ru": "geoip:cloudflare",
       "file": "geoip-cloudflare.lst",
-      "count": 851,
+      "count": 852,
       "default_on": false
     },
     {
@@ -525,7 +525,7 @@
       "id": "geoip-datacamp",
       "name_ru": "geoip:datacamp",
       "file": "geoip-datacamp.lst",
-      "count": 2955,
+      "count": 2954,
       "default_on": false
     },
     {
@@ -1477,7 +1477,7 @@
       "id": "geoip-ovh",
       "name_ru": "geoip:ovh",
       "file": "geoip-ovh.lst",
-      "count": 669,
+      "count": 670,
       "default_on": false
     },
     {
@@ -2850,7 +2850,7 @@
       "id": "svc_geoip-constant",
       "name_ru": "geoip:constant",
       "file": "geoip-constant.lst",
-      "count": 901,
+      "count": 760,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5880,7 +5880,7 @@
       "id": "geosite-alphabet",
       "name_ru": "geosite:alphabet",
       "file": "geosite-alphabet.lst",
-      "count": 1029,
+      "count": 1035,
       "default_on": false,
       "kind": "domains"
     },
@@ -7192,7 +7192,7 @@
       "id": "geosite-category-companies",
       "name_ru": "geosite:category-companies",
       "file": "geosite-category-companies.lst",
-      "count": 8102,
+      "count": 8108,
       "default_on": false,
       "kind": "domains"
     },
@@ -10008,7 +10008,7 @@
       "id": "geosite-google",
       "name_ru": "geosite:google",
       "file": "geosite-google.lst",
-      "count": 1019,
+      "count": 1025,
       "default_on": false,
       "kind": "domains"
     },
