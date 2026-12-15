@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-14_19-29",
-  "generated_at": "2026-12-14T19:29:16Z",
+  "version": "2026-12-15_23-18",
+  "generated_at": "2026-12-15T23:18:39Z",
   "base_url": "https://raw.githubusercontent.com/OLAF74/splify2-lists/main/lists",
   "categories": [
     {
@@ -21,7 +21,7 @@
       "id": "geoip-aeza",
       "name_ru": "geoip:aeza",
       "file": "geoip-aeza.lst",
-      "count": 177,
+      "count": 169,
       "default_on": false
     },
     {
@@ -49,7 +49,7 @@
       "id": "geoip-akamai",
       "name_ru": "geoip:akamai",
       "file": "geoip-akamai.lst",
-      "count": 344,
+      "count": 343,
       "default_on": false
     },
     {
@@ -70,7 +70,7 @@
       "id": "geoip-amazon",
       "name_ru": "geoip:amazon",
       "file": "geoip-amazon.lst",
-      "count": 1764,
+      "count": 1767,
       "default_on": false
     },
     {
@@ -84,14 +84,14 @@
       "id": "geoip-antifilter-community",
       "name_ru": "geoip:antifilter-community",
       "file": "geoip-antifilter-community.lst",
-      "count": 928,
+      "count": 915,
       "default_on": false
     },
     {
       "id": "geoip-antifilter",
       "name_ru": "geoip:antifilter",
       "file": "geoip-antifilter.lst",
-      "count": 12368,
+      "count": 12303,
       "default_on": false
     },
     {
@@ -427,7 +427,7 @@
       "id": "geoip-cloudflare",
       "name_ru": "geoip:cloudflare",
       "file": "geoip-cloudflare.lst",
-      "count": 852,
+      "count": 855,
       "default_on": false
     },
     {
@@ -462,7 +462,7 @@
       "id": "geoip-constant",
       "name_ru": "geoip:constant",
       "file": "geoip-constant.lst",
-      "count": 866,
+      "count": 862,
       "default_on": false
     },
     {
@@ -525,7 +525,7 @@
       "id": "geoip-datacamp",
       "name_ru": "geoip:datacamp",
       "file": "geoip-datacamp.lst",
-      "count": 2954,
+      "count": 2967,
       "default_on": false
     },
     {
@@ -728,7 +728,7 @@
       "id": "geoip-gcore",
       "name_ru": "geoip:gcore",
       "file": "geoip-gcore.lst",
-      "count": 336,
+      "count": 330,
       "default_on": false
     },
     {
@@ -777,7 +777,7 @@
       "id": "geoip-github",
       "name_ru": "geoip:github",
       "file": "geoip-github.lst",
-      "count": 4059,
+      "count": 4141,
       "default_on": false
     },
     {
@@ -854,7 +854,7 @@
       "id": "geoip-gthost",
       "name_ru": "geoip:gthost",
       "file": "geoip-gthost.lst",
-      "count": 236,
+      "count": 234,
       "default_on": false
     },
     {
@@ -882,7 +882,7 @@
       "id": "geoip-hetzner",
       "name_ru": "geoip:hetzner",
       "file": "geoip-hetzner.lst",
-      "count": 115,
+      "count": 116,
       "default_on": false
     },
     {
@@ -1470,14 +1470,14 @@
       "id": "geoip-oracle",
       "name_ru": "geoip:oracle",
       "file": "geoip-oracle.lst",
-      "count": 1436,
+      "count": 1438,
       "default_on": false
     },
     {
       "id": "geoip-ovh",
       "name_ru": "geoip:ovh",
       "file": "geoip-ovh.lst",
-      "count": 670,
+      "count": 671,
       "default_on": false
     },
     {
@@ -2278,7 +2278,7 @@
       "id": "svc_geoip-amazon",
       "name_ru": "geoip:amazon",
       "file": "geoip-amazon.lst",
-      "count": 2367,
+      "count": 2368,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2850,7 +2850,7 @@
       "id": "svc_geoip-constant",
       "name_ru": "geoip:constant",
       "file": "geoip-constant.lst",
-      "count": 760,
+      "count": 757,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2949,7 +2949,7 @@
       "id": "svc_geoip-datacamp",
       "name_ru": "geoip:datacamp",
       "file": "geoip-datacamp.lst",
-      "count": 248,
+      "count": 254,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3312,7 +3312,7 @@
       "id": "svc_geoip-github",
       "name_ru": "geoip:github",
       "file": "geoip-github.lst",
-      "count": 2548,
+      "count": 1482,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4401,7 +4401,7 @@
       "id": "svc_geoip-oracle",
       "name_ru": "geoip:oracle",
       "file": "geoip-oracle.lst",
-      "count": 554,
+      "count": 558,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4412,7 +4412,7 @@
       "id": "svc_geoip-ovh",
       "name_ru": "geoip:ovh",
       "file": "geoip-ovh.lst",
-      "count": 18,
+      "count": 19,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4863,7 +4863,7 @@
       "id": "svc_geoip-sony",
       "name_ru": "geoip:sony",
       "file": "geoip-sony.lst",
-      "count": 52,
+      "count": 53,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5856,7 +5856,7 @@
       "id": "geosite-aliyun-drive",
       "name_ru": "geosite:aliyun-drive",
       "file": "geosite-aliyun-drive.lst",
-      "count": 6,
+      "count": 5,
       "default_on": false,
       "kind": "domains"
     },
@@ -5864,7 +5864,7 @@
       "id": "geosite-aliyun",
       "name_ru": "geosite:aliyun",
       "file": "geosite-aliyun.lst",
-      "count": 89,
+      "count": 90,
       "default_on": false,
       "kind": "domains"
     },
@@ -5880,7 +5880,7 @@
       "id": "geosite-alphabet",
       "name_ru": "geosite:alphabet",
       "file": "geosite-alphabet.lst",
-      "count": 1036,
+      "count": 1038,
       "default_on": false,
       "kind": "domains"
     },
@@ -7056,7 +7056,7 @@
       "id": "geosite-category-ads-and-telemetry",
       "name_ru": "geosite:category-ads-and-telemetry",
       "file": "geosite-category-ads-and-telemetry.lst",
-      "count": 825,
+      "count": 826,
       "default_on": false,
       "kind": "domains"
     },
@@ -7064,7 +7064,7 @@
       "id": "geosite-category-ai-chat",
       "name_ru": "geosite:category-ai-chat",
       "file": "geosite-category-ai-chat.lst",
-      "count": 239,
+      "count": 240,
       "default_on": false,
       "kind": "domains"
     },
@@ -7080,7 +7080,7 @@
       "id": "geosite-category-ai",
       "name_ru": "geosite:category-ai",
       "file": "geosite-category-ai.lst",
-      "count": 239,
+      "count": 240,
       "default_on": false,
       "kind": "domains"
     },
@@ -7192,7 +7192,7 @@
       "id": "geosite-category-companies",
       "name_ru": "geosite:category-companies",
       "file": "geosite-category-companies.lst",
-      "count": 8109,
+      "count": 8116,
       "default_on": false,
       "kind": "domains"
     },
@@ -7304,7 +7304,7 @@
       "id": "geosite-category-entertainment",
       "name_ru": "geosite:category-entertainment",
       "file": "geosite-category-entertainment.lst",
-      "count": 2099,
+      "count": 2100,
       "default_on": false,
       "kind": "domains"
     },
@@ -7584,7 +7584,7 @@
       "id": "geosite-category-ru",
       "name_ru": "geosite:category-ru",
       "file": "geosite-category-ru.lst",
-      "count": 1167,
+      "count": 1169,
       "default_on": false,
       "kind": "domains"
     },
@@ -7688,7 +7688,7 @@
       "id": "geosite-category-telemetry",
       "name_ru": "geosite:category-telemetry",
       "file": "geosite-category-telemetry.lst",
-      "count": 229,
+      "count": 231,
       "default_on": false,
       "kind": "domains"
     },
@@ -10008,7 +10008,7 @@
       "id": "geosite-google",
       "name_ru": "geosite:google",
       "file": "geosite-google.lst",
-      "count": 1026,
+      "count": 1028,
       "default_on": false,
       "kind": "domains"
     },
@@ -13104,7 +13104,7 @@
       "id": "geosite-okaapps",
       "name_ru": "geosite:okaapps",
       "file": "geosite-okaapps.lst",
-      "count": 1,
+      "count": 2,
       "default_on": false,
       "kind": "domains"
     },
@@ -15728,7 +15728,7 @@
       "id": "geosite-timeweb",
       "name_ru": "geosite:timeweb",
       "file": "geosite-timeweb.lst",
-      "count": 5,
+      "count": 10,
       "default_on": false,
       "kind": "domains"
     },
@@ -17088,7 +17088,7 @@
       "id": "geosite-youtube",
       "name_ru": "geosite:youtube",
       "file": "geosite-youtube.lst",
-      "count": 173,
+      "count": 174,
       "default_on": false,
       "kind": "domains"
     },

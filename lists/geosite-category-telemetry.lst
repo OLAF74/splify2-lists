@@ -1,4 +1,5 @@
 # name: geosite:category-telemetry
+51.la
 adash-c.m.taobao.com
 adash-c.ut.taobao.com
 adash-emas.cn-hangzhou.aliyuncs.com
@@ -95,6 +96,7 @@ fclog.baidu.com
 firebase-settings.crashlytics.com
 firebaselogging-pa.googleapis.com
 firebaselogging.googleapis.com
+flurry.com
 gs.amplitude.com
 gs.eu.amplitude.com
 h-adashx.ut.ele.me
