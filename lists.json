@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-17_09-58",
-  "generated_at": "2026-12-17T09:58:41Z",
+  "version": "2026-12-18_09-45",
+  "generated_at": "2026-12-18T09:45:17Z",
   "base_url": "https://raw.githubusercontent.com/OLAF74/splify2-lists/main/lists",
   "categories": [
     {
@@ -14,7 +14,7 @@
       "id": "geoip-ae",
       "name_ru": "geoip:ae",
       "file": "geoip-ae.lst",
-      "count": 4600,
+      "count": 4684,
       "default_on": false
     },
     {
@@ -42,35 +42,35 @@
       "id": "geoip-ai",
       "name_ru": "geoip:ai",
       "file": "geoip-ai.lst",
-      "count": 106,
+      "count": 113,
       "default_on": false
     },
     {
       "id": "geoip-akamai",
       "name_ru": "geoip:akamai",
       "file": "geoip-akamai.lst",
-      "count": 343,
+      "count": 344,
       "default_on": false
     },
     {
       "id": "geoip-al",
       "name_ru": "geoip:al",
       "file": "geoip-al.lst",
-      "count": 628,
+      "count": 629,
       "default_on": false
     },
     {
       "id": "geoip-am",
       "name_ru": "geoip:am",
       "file": "geoip-am.lst",
-      "count": 481,
+      "count": 483,
       "default_on": false
     },
     {
       "id": "geoip-amazon",
       "name_ru": "geoip:amazon",
       "file": "geoip-amazon.lst",
-      "count": 1767,
+      "count": 1768,
       "default_on": false
     },
     {
@@ -84,14 +84,14 @@
       "id": "geoip-antifilter-community",
       "name_ru": "geoip:antifilter-community",
       "file": "geoip-antifilter-community.lst",
-      "count": 926,
+      "count": 929,
       "default_on": false
     },
     {
       "id": "geoip-antifilter",
       "name_ru": "geoip:antifilter",
       "file": "geoip-antifilter.lst",
-      "count": 12182,
+      "count": 12135,
       "default_on": false
     },
     {
@@ -119,28 +119,28 @@
       "id": "geoip-ar",
       "name_ru": "geoip:ar",
       "file": "geoip-ar.lst",
-      "count": 4974,
+      "count": 4975,
       "default_on": false
     },
     {
       "id": "geoip-as",
       "name_ru": "geoip:as",
       "file": "geoip-as.lst",
-      "count": 115,
+      "count": 114,
       "default_on": false
     },
     {
       "id": "geoip-at",
       "name_ru": "geoip:at",
       "file": "geoip-at.lst",
-      "count": 6049,
+      "count": 6063,
       "default_on": false
     },
     {
       "id": "geoip-au",
       "name_ru": "geoip:au",
       "file": "geoip-au.lst",
-      "count": 17146,
+      "count": 17132,
       "default_on": false
     },
     {
@@ -161,7 +161,7 @@
       "id": "geoip-az",
       "name_ru": "geoip:az",
       "file": "geoip-az.lst",
-      "count": 483,
+      "count": 484,
       "default_on": false
     },
     {
@@ -175,7 +175,7 @@
       "id": "geoip-ba",
       "name_ru": "geoip:ba",
       "file": "geoip-ba.lst",
-      "count": 488,
+      "count": 490,
       "default_on": false
     },
     {
@@ -189,14 +189,14 @@
       "id": "geoip-bd",
       "name_ru": "geoip:bd",
       "file": "geoip-bd.lst",
-      "count": 3190,
+      "count": 3310,
       "default_on": false
     },
     {
       "id": "geoip-be",
       "name_ru": "geoip:be",
       "file": "geoip-be.lst",
-      "count": 8747,
+      "count": 8757,
       "default_on": false
     },
     {
@@ -210,14 +210,14 @@
       "id": "geoip-bf",
       "name_ru": "geoip:bf",
       "file": "geoip-bf.lst",
-      "count": 182,
+      "count": 184,
       "default_on": false
     },
     {
       "id": "geoip-bg",
       "name_ru": "geoip:bg",
       "file": "geoip-bg.lst",
-      "count": 3094,
+      "count": 3105,
       "default_on": false
     },
     {
@@ -238,14 +238,14 @@
       "id": "geoip-bj",
       "name_ru": "geoip:bj",
       "file": "geoip-bj.lst",
-      "count": 141,
+      "count": 142,
       "default_on": false
     },
     {
       "id": "geoip-bl",
       "name_ru": "geoip:bl",
       "file": "geoip-bl.lst",
-      "count": 53,
+      "count": 54,
       "default_on": false
     },
     {
@@ -273,7 +273,7 @@
       "id": "geoip-bo",
       "name_ru": "geoip:bo",
       "file": "geoip-bo.lst",
-      "count": 502,
+      "count": 503,
       "default_on": false
     },
     {
@@ -287,7 +287,7 @@
       "id": "geoip-br",
       "name_ru": "geoip:br",
       "file": "geoip-br.lst",
-      "count": 14981,
+      "count": 15004,
       "default_on": false
     },
     {
@@ -329,14 +329,14 @@
       "id": "geoip-bw",
       "name_ru": "geoip:bw",
       "file": "geoip-bw.lst",
-      "count": 204,
+      "count": 205,
       "default_on": false
     },
     {
       "id": "geoip-by",
       "name_ru": "geoip:by",
       "file": "geoip-by.lst",
-      "count": 533,
+      "count": 526,
       "default_on": false
     },
     {
@@ -350,7 +350,7 @@
       "id": "geoip-ca",
       "name_ru": "geoip:ca",
       "file": "geoip-ca.lst",
-      "count": 50271,
+      "count": 50297,
       "default_on": false
     },
     {
@@ -399,14 +399,14 @@
       "id": "geoip-ch",
       "name_ru": "geoip:ch",
       "file": "geoip-ch.lst",
-      "count": 8934,
+      "count": 8927,
       "default_on": false
     },
     {
       "id": "geoip-ci",
       "name_ru": "geoip:ci",
       "file": "geoip-ci.lst",
-      "count": 421,
+      "count": 422,
       "default_on": false
     },
     {
@@ -420,14 +420,14 @@
       "id": "geoip-cl",
       "name_ru": "geoip:cl",
       "file": "geoip-cl.lst",
-      "count": 2843,
+      "count": 2849,
       "default_on": false
     },
     {
       "id": "geoip-cloudflare",
       "name_ru": "geoip:cloudflare",
       "file": "geoip-cloudflare.lst",
-      "count": 856,
+      "count": 850,
       "default_on": false
     },
     {
@@ -441,28 +441,28 @@
       "id": "geoip-cm",
       "name_ru": "geoip:cm",
       "file": "geoip-cm.lst",
-      "count": 286,
+      "count": 288,
       "default_on": false
     },
     {
       "id": "geoip-co",
       "name_ru": "geoip:co",
       "file": "geoip-co.lst",
-      "count": 3737,
+      "count": 3741,
       "default_on": false
     },
     {
       "id": "geoip-cogent",
       "name_ru": "geoip:cogent",
       "file": "geoip-cogent.lst",
-      "count": 620,
+      "count": 622,
       "default_on": false
     },
     {
       "id": "geoip-constant",
       "name_ru": "geoip:constant",
       "file": "geoip-constant.lst",
-      "count": 1007,
+      "count": 1008,
       "default_on": false
     },
     {
@@ -476,7 +476,7 @@
       "id": "geoip-cr",
       "name_ru": "geoip:cr",
       "file": "geoip-cr.lst",
-      "count": 894,
+      "count": 895,
       "default_on": false
     },
     {
@@ -490,7 +490,7 @@
       "id": "geoip-cv",
       "name_ru": "geoip:cv",
       "file": "geoip-cv.lst",
-      "count": 124,
+      "count": 125,
       "default_on": false
     },
     {
@@ -511,21 +511,21 @@
       "id": "geoip-cy",
       "name_ru": "geoip:cy",
       "file": "geoip-cy.lst",
-      "count": 1247,
+      "count": 1250,
       "default_on": false
     },
     {
       "id": "geoip-cz",
       "name_ru": "geoip:cz",
       "file": "geoip-cz.lst",
-      "count": 5045,
+      "count": 5066,
       "default_on": false
     },
     {
       "id": "geoip-datacamp",
       "name_ru": "geoip:datacamp",
       "file": "geoip-datacamp.lst",
-      "count": 2975,
+      "count": 2974,
       "default_on": false
     },
     {
@@ -539,7 +539,7 @@
       "id": "geoip-de",
       "name_ru": "geoip:de",
       "file": "geoip-de.lst",
-      "count": 47065,
+      "count": 46989,
       "default_on": false
     },
     {
@@ -560,14 +560,14 @@
       "id": "geoip-dj",
       "name_ru": "geoip:dj",
       "file": "geoip-dj.lst",
-      "count": 113,
+      "count": 116,
       "default_on": false
     },
     {
       "id": "geoip-dk",
       "name_ru": "geoip:dk",
       "file": "geoip-dk.lst",
-      "count": 5323,
+      "count": 5329,
       "default_on": false
     },
     {
@@ -581,7 +581,7 @@
       "id": "geoip-do",
       "name_ru": "geoip:do",
       "file": "geoip-do.lst",
-      "count": 926,
+      "count": 925,
       "default_on": false
     },
     {
@@ -595,21 +595,21 @@
       "id": "geoip-ec",
       "name_ru": "geoip:ec",
       "file": "geoip-ec.lst",
-      "count": 1240,
+      "count": 1243,
       "default_on": false
     },
     {
       "id": "geoip-ee",
       "name_ru": "geoip:ee",
       "file": "geoip-ee.lst",
-      "count": 1636,
+      "count": 1643,
       "default_on": false
     },
     {
       "id": "geoip-eg",
       "name_ru": "geoip:eg",
       "file": "geoip-eg.lst",
-      "count": 1139,
+      "count": 1132,
       "default_on": false
     },
     {
@@ -644,7 +644,7 @@
       "id": "geoip-es",
       "name_ru": "geoip:es",
       "file": "geoip-es.lst",
-      "count": 16272,
+      "count": 16368,
       "default_on": false
     },
     {
@@ -672,7 +672,7 @@
       "id": "geoip-fi",
       "name_ru": "geoip:fi",
       "file": "geoip-fi.lst",
-      "count": 5683,
+      "count": 5693,
       "default_on": false
     },
     {
@@ -707,7 +707,7 @@
       "id": "geoip-fr",
       "name_ru": "geoip:fr",
       "file": "geoip-fr.lst",
-      "count": 48082,
+      "count": 48143,
       "default_on": false
     },
     {
@@ -721,14 +721,14 @@
       "id": "geoip-gb",
       "name_ru": "geoip:gb",
       "file": "geoip-gb.lst",
-      "count": 62194,
+      "count": 62296,
       "default_on": false
     },
     {
       "id": "geoip-gcore",
       "name_ru": "geoip:gcore",
       "file": "geoip-gcore.lst",
-      "count": 329,
+      "count": 328,
       "default_on": false
     },
     {
@@ -742,7 +742,7 @@
       "id": "geoip-ge",
       "name_ru": "geoip:ge",
       "file": "geoip-ge.lst",
-      "count": 656,
+      "count": 657,
       "default_on": false
     },
     {
@@ -756,21 +756,21 @@
       "id": "geoip-gg",
       "name_ru": "geoip:gg",
       "file": "geoip-gg.lst",
-      "count": 204,
+      "count": 205,
       "default_on": false
     },
     {
       "id": "geoip-gh",
       "name_ru": "geoip:gh",
       "file": "geoip-gh.lst",
-      "count": 460,
+      "count": 461,
       "default_on": false
     },
     {
       "id": "geoip-gi",
       "name_ru": "geoip:gi",
       "file": "geoip-gi.lst",
-      "count": 217,
+      "count": 218,
       "default_on": false
     },
     {
@@ -791,35 +791,35 @@
       "id": "geoip-glesys",
       "name_ru": "geoip:glesys",
       "file": "geoip-glesys.lst",
-      "count": 187,
+      "count": 188,
       "default_on": false
     },
     {
       "id": "geoip-gm",
       "name_ru": "geoip:gm",
       "file": "geoip-gm.lst",
-      "count": 105,
+      "count": 107,
       "default_on": false
     },
     {
       "id": "geoip-gn",
       "name_ru": "geoip:gn",
       "file": "geoip-gn.lst",
-      "count": 124,
+      "count": 125,
       "default_on": false
     },
     {
       "id": "geoip-google",
       "name_ru": "geoip:google",
       "file": "geoip-google.lst",
-      "count": 3048,
+      "count": 3035,
       "default_on": false
     },
     {
       "id": "geoip-gp",
       "name_ru": "geoip:gp",
       "file": "geoip-gp.lst",
-      "count": 301,
+      "count": 302,
       "default_on": false
     },
     {
@@ -833,7 +833,7 @@
       "id": "geoip-gr",
       "name_ru": "geoip:gr",
       "file": "geoip-gr.lst",
-      "count": 2017,
+      "count": 2015,
       "default_on": false
     },
     {
@@ -847,14 +847,14 @@
       "id": "geoip-gt",
       "name_ru": "geoip:gt",
       "file": "geoip-gt.lst",
-      "count": 807,
+      "count": 810,
       "default_on": false
     },
     {
       "id": "geoip-gthost",
       "name_ru": "geoip:gthost",
       "file": "geoip-gthost.lst",
-      "count": 234,
+      "count": 233,
       "default_on": false
     },
     {
@@ -868,7 +868,7 @@
       "id": "geoip-gw",
       "name_ru": "geoip:gw",
       "file": "geoip-gw.lst",
-      "count": 76,
+      "count": 77,
       "default_on": false
     },
     {
@@ -889,7 +889,7 @@
       "id": "geoip-hk",
       "name_ru": "geoip:hk",
       "file": "geoip-hk.lst",
-      "count": 17772,
+      "count": 17828,
       "default_on": false
     },
     {
@@ -903,7 +903,7 @@
       "id": "geoip-hn",
       "name_ru": "geoip:hn",
       "file": "geoip-hn.lst",
-      "count": 685,
+      "count": 686,
       "default_on": false
     },
     {
@@ -924,42 +924,42 @@
       "id": "geoip-hu",
       "name_ru": "geoip:hu",
       "file": "geoip-hu.lst",
-      "count": 2400,
+      "count": 2403,
       "default_on": false
     },
     {
       "id": "geoip-id",
       "name_ru": "geoip:id",
       "file": "geoip-id.lst",
-      "count": 8138,
+      "count": 8159,
       "default_on": false
     },
     {
       "id": "geoip-ie",
       "name_ru": "geoip:ie",
       "file": "geoip-ie.lst",
-      "count": 7338,
+      "count": 7357,
       "default_on": false
     },
     {
       "id": "geoip-il",
       "name_ru": "geoip:il",
       "file": "geoip-il.lst",
-      "count": 3806,
+      "count": 3858,
       "default_on": false
     },
     {
       "id": "geoip-im",
       "name_ru": "geoip:im",
       "file": "geoip-im.lst",
-      "count": 383,
+      "count": 385,
       "default_on": false
     },
     {
       "id": "geoip-in",
       "name_ru": "geoip:in",
       "file": "geoip-in.lst",
-      "count": 16972,
+      "count": 17028,
       "default_on": false
     },
     {
@@ -973,28 +973,28 @@
       "id": "geoip-iq",
       "name_ru": "geoip:iq",
       "file": "geoip-iq.lst",
-      "count": 886,
+      "count": 890,
       "default_on": false
     },
     {
       "id": "geoip-ir",
       "name_ru": "geoip:ir",
       "file": "geoip-ir.lst",
-      "count": 2351,
+      "count": 2353,
       "default_on": false
     },
     {
       "id": "geoip-is",
       "name_ru": "geoip:is",
       "file": "geoip-is.lst",
-      "count": 461,
+      "count": 467,
       "default_on": false
     },
     {
       "id": "geoip-it",
       "name_ru": "geoip:it",
       "file": "geoip-it.lst",
-      "count": 13178,
+      "count": 13269,
       "default_on": false
     },
     {
@@ -1015,35 +1015,35 @@
       "id": "geoip-jo",
       "name_ru": "geoip:jo",
       "file": "geoip-jo.lst",
-      "count": 535,
+      "count": 536,
       "default_on": false
     },
     {
       "id": "geoip-jp",
       "name_ru": "geoip:jp",
       "file": "geoip-jp.lst",
-      "count": 21534,
+      "count": 21548,
       "default_on": false
     },
     {
       "id": "geoip-ke",
       "name_ru": "geoip:ke",
       "file": "geoip-ke.lst",
-      "count": 1457,
+      "count": 1461,
       "default_on": false
     },
     {
       "id": "geoip-kg",
       "name_ru": "geoip:kg",
       "file": "geoip-kg.lst",
-      "count": 313,
+      "count": 314,
       "default_on": false
     },
     {
       "id": "geoip-kh",
       "name_ru": "geoip:kh",
       "file": "geoip-kh.lst",
-      "count": 706,
+      "count": 705,
       "default_on": false
     },
     {
@@ -1057,14 +1057,14 @@
       "id": "geoip-km",
       "name_ru": "geoip:km",
       "file": "geoip-km.lst",
-      "count": 97,
+      "count": 98,
       "default_on": false
     },
     {
       "id": "geoip-kn",
       "name_ru": "geoip:kn",
       "file": "geoip-kn.lst",
-      "count": 143,
+      "count": 139,
       "default_on": false
     },
     {
@@ -1078,7 +1078,7 @@
       "id": "geoip-kr",
       "name_ru": "geoip:kr",
       "file": "geoip-kr.lst",
-      "count": 5515,
+      "count": 5520,
       "default_on": false
     },
     {
@@ -1099,7 +1099,7 @@
       "id": "geoip-kz",
       "name_ru": "geoip:kz",
       "file": "geoip-kz.lst",
-      "count": 1630,
+      "count": 1634,
       "default_on": false
     },
     {
@@ -1127,7 +1127,7 @@
       "id": "geoip-li",
       "name_ru": "geoip:li",
       "file": "geoip-li.lst",
-      "count": 480,
+      "count": 479,
       "default_on": false
     },
     {
@@ -1141,7 +1141,7 @@
       "id": "geoip-lr",
       "name_ru": "geoip:lr",
       "file": "geoip-lr.lst",
-      "count": 129,
+      "count": 130,
       "default_on": false
     },
     {
@@ -1155,21 +1155,21 @@
       "id": "geoip-lt",
       "name_ru": "geoip:lt",
       "file": "geoip-lt.lst",
-      "count": 2066,
+      "count": 2068,
       "default_on": false
     },
     {
       "id": "geoip-lu",
       "name_ru": "geoip:lu",
       "file": "geoip-lu.lst",
-      "count": 2328,
+      "count": 2331,
       "default_on": false
     },
     {
       "id": "geoip-lv",
       "name_ru": "geoip:lv",
       "file": "geoip-lv.lst",
-      "count": 1547,
+      "count": 1552,
       "default_on": false
     },
     {
@@ -1183,28 +1183,28 @@
       "id": "geoip-ma",
       "name_ru": "geoip:ma",
       "file": "geoip-ma.lst",
-      "count": 586,
+      "count": 587,
       "default_on": false
     },
     {
       "id": "geoip-mc",
       "name_ru": "geoip:mc",
       "file": "geoip-mc.lst",
-      "count": 338,
+      "count": 339,
       "default_on": false
     },
     {
       "id": "geoip-md",
       "name_ru": "geoip:md",
       "file": "geoip-md.lst",
-      "count": 1009,
+      "count": 975,
       "default_on": false
     },
     {
       "id": "geoip-me",
       "name_ru": "geoip:me",
       "file": "geoip-me.lst",
-      "count": 245,
+      "count": 246,
       "default_on": false
     },
     {
@@ -1239,7 +1239,7 @@
       "id": "geoip-mg",
       "name_ru": "geoip:mg",
       "file": "geoip-mg.lst",
-      "count": 132,
+      "count": 133,
       "default_on": false
     },
     {
@@ -1260,14 +1260,14 @@
       "id": "geoip-ml",
       "name_ru": "geoip:ml",
       "file": "geoip-ml.lst",
-      "count": 124,
+      "count": 123,
       "default_on": false
     },
     {
       "id": "geoip-mm",
       "name_ru": "geoip:mm",
       "file": "geoip-mm.lst",
-      "count": 533,
+      "count": 534,
       "default_on": false
     },
     {
@@ -1288,14 +1288,14 @@
       "id": "geoip-mp",
       "name_ru": "geoip:mp",
       "file": "geoip-mp.lst",
-      "count": 61,
+      "count": 63,
       "default_on": false
     },
     {
       "id": "geoip-mq",
       "name_ru": "geoip:mq",
       "file": "geoip-mq.lst",
-      "count": 293,
+      "count": 300,
       "default_on": false
     },
     {
@@ -1316,7 +1316,7 @@
       "id": "geoip-mt",
       "name_ru": "geoip:mt",
       "file": "geoip-mt.lst",
-      "count": 518,
+      "count": 520,
       "default_on": false
     },
     {
@@ -1337,28 +1337,28 @@
       "id": "geoip-mw",
       "name_ru": "geoip:mw",
       "file": "geoip-mw.lst",
-      "count": 152,
+      "count": 153,
       "default_on": false
     },
     {
       "id": "geoip-mx",
       "name_ru": "geoip:mx",
       "file": "geoip-mx.lst",
-      "count": 6714,
+      "count": 6736,
       "default_on": false
     },
     {
       "id": "geoip-my",
       "name_ru": "geoip:my",
       "file": "geoip-my.lst",
-      "count": 3434,
+      "count": 3433,
       "default_on": false
     },
     {
       "id": "geoip-mz",
       "name_ru": "geoip:mz",
       "file": "geoip-mz.lst",
-      "count": 261,
+      "count": 262,
       "default_on": false
     },
     {
@@ -1400,7 +1400,7 @@
       "id": "geoip-ng",
       "name_ru": "geoip:ng",
       "file": "geoip-ng.lst",
-      "count": 1589,
+      "count": 1590,
       "default_on": false
     },
     {
@@ -1421,21 +1421,21 @@
       "id": "geoip-nl",
       "name_ru": "geoip:nl",
       "file": "geoip-nl.lst",
-      "count": 31384,
+      "count": 31482,
       "default_on": false
     },
     {
       "id": "geoip-no",
       "name_ru": "geoip:no",
       "file": "geoip-no.lst",
-      "count": 4545,
+      "count": 4557,
       "default_on": false
     },
     {
       "id": "geoip-np",
       "name_ru": "geoip:np",
       "file": "geoip-np.lst",
-      "count": 578,
+      "count": 579,
       "default_on": false
     },
     {
@@ -1456,28 +1456,28 @@
       "id": "geoip-nz",
       "name_ru": "geoip:nz",
       "file": "geoip-nz.lst",
-      "count": 2987,
+      "count": 2991,
       "default_on": false
     },
     {
       "id": "geoip-om",
       "name_ru": "geoip:om",
       "file": "geoip-om.lst",
-      "count": 454,
+      "count": 455,
       "default_on": false
     },
     {
       "id": "geoip-oracle",
       "name_ru": "geoip:oracle",
       "file": "geoip-oracle.lst",
-      "count": 1446,
+      "count": 1453,
       "default_on": false
     },
     {
       "id": "geoip-ovh",
       "name_ru": "geoip:ovh",
       "file": "geoip-ovh.lst",
-      "count": 666,
+      "count": 667,
       "default_on": false
     },
     {
@@ -1491,7 +1491,7 @@
       "id": "geoip-pe",
       "name_ru": "geoip:pe",
       "file": "geoip-pe.lst",
-      "count": 1783,
+      "count": 1786,
       "default_on": false
     },
     {
@@ -1512,21 +1512,21 @@
       "id": "geoip-ph",
       "name_ru": "geoip:ph",
       "file": "geoip-ph.lst",
-      "count": 3062,
+      "count": 3061,
       "default_on": false
     },
     {
       "id": "geoip-pk",
       "name_ru": "geoip:pk",
       "file": "geoip-pk.lst",
-      "count": 1752,
+      "count": 1763,
       "default_on": false
     },
     {
       "id": "geoip-pl",
       "name_ru": "geoip:pl",
       "file": "geoip-pl.lst",
-      "count": 13119,
+      "count": 13158,
       "default_on": false
     },
     {
@@ -1554,7 +1554,7 @@
       "id": "geoip-pr",
       "name_ru": "geoip:pr",
       "file": "geoip-pr.lst",
-      "count": 1395,
+      "count": 1413,
       "default_on": false
     },
     {
@@ -1575,7 +1575,7 @@
       "id": "geoip-pt",
       "name_ru": "geoip:pt",
       "file": "geoip-pt.lst",
-      "count": 2759,
+      "count": 2769,
       "default_on": false
     },
     {
@@ -1589,14 +1589,14 @@
       "id": "geoip-py",
       "name_ru": "geoip:py",
       "file": "geoip-py.lst",
-      "count": 553,
+      "count": 554,
       "default_on": false
     },
     {
       "id": "geoip-qa",
       "name_ru": "geoip:qa",
       "file": "geoip-qa.lst",
-      "count": 603,
+      "count": 604,
       "default_on": false
     },
     {
@@ -1610,7 +1610,7 @@
       "id": "geoip-re",
       "name_ru": "geoip:re",
       "file": "geoip-re.lst",
-      "count": 411,
+      "count": 409,
       "default_on": false
     },
     {
@@ -1624,7 +1624,7 @@
       "id": "geoip-ro",
       "name_ru": "geoip:ro",
       "file": "geoip-ro.lst",
-      "count": 5077,
+      "count": 5068,
       "default_on": false
     },
     {
@@ -1638,7 +1638,7 @@
       "id": "geoip-rs",
       "name_ru": "geoip:rs",
       "file": "geoip-rs.lst",
-      "count": 1440,
+      "count": 1439,
       "default_on": false
     },
     {
@@ -1652,7 +1652,7 @@
       "id": "geoip-ru",
       "name_ru": "geoip:ru",
       "file": "geoip-ru.lst",
-      "count": 16070,
+      "count": 16073,
       "default_on": false
     },
     {
@@ -1666,7 +1666,7 @@
       "id": "geoip-sa",
       "name_ru": "geoip:sa",
       "file": "geoip-sa.lst",
-      "count": 2377,
+      "count": 2385,
       "default_on": false
     },
     {
@@ -1680,7 +1680,7 @@
       "id": "geoip-sc",
       "name_ru": "geoip:sc",
       "file": "geoip-sc.lst",
-      "count": 2691,
+      "count": 2695,
       "default_on": false
     },
     {
@@ -1708,14 +1708,14 @@
       "id": "geoip-se",
       "name_ru": "geoip:se",
       "file": "geoip-se.lst",
-      "count": 14335,
+      "count": 14359,
       "default_on": false
     },
     {
       "id": "geoip-sg",
       "name_ru": "geoip:sg",
       "file": "geoip-sg.lst",
-      "count": 16125,
+      "count": 16110,
       "default_on": false
     },
     {
@@ -1729,7 +1729,7 @@
       "id": "geoip-si",
       "name_ru": "geoip:si",
       "file": "geoip-si.lst",
-      "count": 1313,
+      "count": 1316,
       "default_on": false
     },
     {
@@ -1743,28 +1743,28 @@
       "id": "geoip-sk",
       "name_ru": "geoip:sk",
       "file": "geoip-sk.lst",
-      "count": 1575,
+      "count": 1581,
       "default_on": false
     },
     {
       "id": "geoip-sl",
       "name_ru": "geoip:sl",
       "file": "geoip-sl.lst",
-      "count": 165,
+      "count": 167,
       "default_on": false
     },
     {
       "id": "geoip-sm",
       "name_ru": "geoip:sm",
       "file": "geoip-sm.lst",
-      "count": 130,
+      "count": 131,
       "default_on": false
     },
     {
       "id": "geoip-sn",
       "name_ru": "geoip:sn",
       "file": "geoip-sn.lst",
-      "count": 173,
+      "count": 176,
       "default_on": false
     },
     {
@@ -1799,14 +1799,14 @@
       "id": "geoip-st",
       "name_ru": "geoip:st",
       "file": "geoip-st.lst",
-      "count": 74,
+      "count": 75,
       "default_on": false
     },
     {
       "id": "geoip-sv",
       "name_ru": "geoip:sv",
       "file": "geoip-sv.lst",
-      "count": 452,
+      "count": 454,
       "default_on": false
     },
     {
@@ -1848,7 +1848,7 @@
       "id": "geoip-td",
       "name_ru": "geoip:td",
       "file": "geoip-td.lst",
-      "count": 121,
+      "count": 122,
       "default_on": false
     },
     {
@@ -1876,21 +1876,21 @@
       "id": "geoip-tg",
       "name_ru": "geoip:tg",
       "file": "geoip-tg.lst",
-      "count": 104,
+      "count": 105,
       "default_on": false
     },
     {
       "id": "geoip-th",
       "name_ru": "geoip:th",
       "file": "geoip-th.lst",
-      "count": 2797,
+      "count": 2805,
       "default_on": false
     },
     {
       "id": "geoip-tj",
       "name_ru": "geoip:tj",
       "file": "geoip-tj.lst",
-      "count": 197,
+      "count": 199,
       "default_on": false
     },
     {
@@ -1918,7 +1918,7 @@
       "id": "geoip-tn",
       "name_ru": "geoip:tn",
       "file": "geoip-tn.lst",
-      "count": 275,
+      "count": 276,
       "default_on": false
     },
     {
@@ -1932,14 +1932,14 @@
       "id": "geoip-tor",
       "name_ru": "geoip:tor",
       "file": "geoip-tor.lst",
-      "count": 752,
+      "count": 765,
       "default_on": false
     },
     {
       "id": "geoip-tr",
       "name_ru": "geoip:tr",
       "file": "geoip-tr.lst",
-      "count": 5781,
+      "count": 5796,
       "default_on": false
     },
     {
@@ -1960,7 +1960,7 @@
       "id": "geoip-tw",
       "name_ru": "geoip:tw",
       "file": "geoip-tw.lst",
-      "count": 10122,
+      "count": 10117,
       "default_on": false
     },
     {
@@ -1981,7 +1981,7 @@
       "id": "geoip-ua",
       "name_ru": "geoip:ua",
       "file": "geoip-ua.lst",
-      "count": 6287,
+      "count": 6257,
       "default_on": false
     },
     {
@@ -1995,7 +1995,7 @@
       "id": "geoip-ug",
       "name_ru": "geoip:ug",
       "file": "geoip-ug.lst",
-      "count": 343,
+      "count": 347,
       "default_on": false
     },
     {
@@ -2009,14 +2009,14 @@
       "id": "geoip-us",
       "name_ru": "geoip:us",
       "file": "geoip-us.lst",
-      "count": 227287,
+      "count": 227556,
       "default_on": false
     },
     {
       "id": "geoip-uy",
       "name_ru": "geoip:uy",
       "file": "geoip-uy.lst",
-      "count": 379,
+      "count": 380,
       "default_on": false
     },
     {
@@ -2030,7 +2030,7 @@
       "id": "geoip-va",
       "name_ru": "geoip:va",
       "file": "geoip-va.lst",
-      "count": 78,
+      "count": 79,
       "default_on": false
     },
     {
@@ -2051,7 +2051,7 @@
       "id": "geoip-ve",
       "name_ru": "geoip:ve",
       "file": "geoip-ve.lst",
-      "count": 1426,
+      "count": 1432,
       "default_on": false
     },
     {
@@ -2065,28 +2065,28 @@
       "id": "geoip-vg",
       "name_ru": "geoip:vg",
       "file": "geoip-vg.lst",
-      "count": 434,
+      "count": 435,
       "default_on": false
     },
     {
       "id": "geoip-vi",
       "name_ru": "geoip:vi",
       "file": "geoip-vi.lst",
-      "count": 218,
+      "count": 217,
       "default_on": false
     },
     {
       "id": "geoip-vn",
       "name_ru": "geoip:vn",
       "file": "geoip-vn.lst",
-      "count": 2636,
+      "count": 2642,
       "default_on": false
     },
     {
       "id": "geoip-vu",
       "name_ru": "geoip:vu",
       "file": "geoip-vu.lst",
-      "count": 110,
+      "count": 111,
       "default_on": false
     },
     {
@@ -2114,7 +2114,7 @@
       "id": "geoip-xk",
       "name_ru": "geoip:xk",
       "file": "geoip-xk.lst",
-      "count": 218,
+      "count": 219,
       "default_on": false
     },
     {
@@ -2142,7 +2142,7 @@
       "id": "geoip-za",
       "name_ru": "geoip:za",
       "file": "geoip-za.lst",
-      "count": 9691,
+      "count": 9707,
       "default_on": false
     },
     {
@@ -2190,7 +2190,7 @@
       "id": "svc_geoip-ae",
       "name_ru": "geoip:ae",
       "file": "geoip-ae.lst",
-      "count": 3362,
+      "count": 3367,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2256,7 +2256,7 @@
       "id": "svc_geoip-al",
       "name_ru": "geoip:al",
       "file": "geoip-al.lst",
-      "count": 1588,
+      "count": 1587,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2267,7 +2267,7 @@
       "id": "svc_geoip-am",
       "name_ru": "geoip:am",
       "file": "geoip-am.lst",
-      "count": 576,
+      "count": 577,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2333,7 +2333,7 @@
       "id": "svc_geoip-ar",
       "name_ru": "geoip:ar",
       "file": "geoip-ar.lst",
-      "count": 2762,
+      "count": 2767,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2355,7 +2355,7 @@
       "id": "svc_geoip-at",
       "name_ru": "geoip:at",
       "file": "geoip-at.lst",
-      "count": 3873,
+      "count": 3879,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2366,7 +2366,7 @@
       "id": "svc_geoip-au",
       "name_ru": "geoip:au",
       "file": "geoip-au.lst",
-      "count": 144768,
+      "count": 145361,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2399,7 +2399,7 @@
       "id": "svc_geoip-az",
       "name_ru": "geoip:az",
       "file": "geoip-az.lst",
-      "count": 559,
+      "count": 561,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2443,7 +2443,7 @@
       "id": "svc_geoip-bd",
       "name_ru": "geoip:bd",
       "file": "geoip-bd.lst",
-      "count": 2471,
+      "count": 2464,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2454,7 +2454,7 @@
       "id": "svc_geoip-be",
       "name_ru": "geoip:be",
       "file": "geoip-be.lst",
-      "count": 68090,
+      "count": 68098,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2476,7 +2476,7 @@
       "id": "svc_geoip-bf",
       "name_ru": "geoip:bf",
       "file": "geoip-bf.lst",
-      "count": 169,
+      "count": 170,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2487,7 +2487,7 @@
       "id": "svc_geoip-bg",
       "name_ru": "geoip:bg",
       "file": "geoip-bg.lst",
-      "count": 1603,
+      "count": 1605,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2520,7 +2520,7 @@
       "id": "svc_geoip-bj",
       "name_ru": "geoip:bj",
       "file": "geoip-bj.lst",
-      "count": 138,
+      "count": 139,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2586,7 +2586,7 @@
       "id": "svc_geoip-bq",
       "name_ru": "geoip:bq",
       "file": "geoip-bq.lst",
-      "count": 87,
+      "count": 98,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2597,7 +2597,7 @@
       "id": "svc_geoip-br",
       "name_ru": "geoip:br",
       "file": "geoip-br.lst",
-      "count": 14185,
+      "count": 14197,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2685,7 +2685,7 @@
       "id": "svc_geoip-ca",
       "name_ru": "geoip:ca",
       "file": "geoip-ca.lst",
-      "count": 31452,
+      "count": 31503,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2751,7 +2751,7 @@
       "id": "svc_geoip-ch",
       "name_ru": "geoip:ch",
       "file": "geoip-ch.lst",
-      "count": 55051,
+      "count": 55119,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2784,7 +2784,7 @@
       "id": "svc_geoip-cl",
       "name_ru": "geoip:cl",
       "file": "geoip-cl.lst",
-      "count": 8818,
+      "count": 8820,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2817,7 +2817,7 @@
       "id": "svc_geoip-cm",
       "name_ru": "geoip:cm",
       "file": "geoip-cm.lst",
-      "count": 182,
+      "count": 183,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2828,7 +2828,7 @@
       "id": "svc_geoip-co",
       "name_ru": "geoip:co",
       "file": "geoip-co.lst",
-      "count": 2921,
+      "count": 2922,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2850,7 +2850,7 @@
       "id": "svc_geoip-constant",
       "name_ru": "geoip:constant",
       "file": "geoip-constant.lst",
-      "count": 619,
+      "count": 301,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2938,7 +2938,7 @@
       "id": "svc_geoip-cz",
       "name_ru": "geoip:cz",
       "file": "geoip-cz.lst",
-      "count": 6791,
+      "count": 6792,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2949,7 +2949,7 @@
       "id": "svc_geoip-datacamp",
       "name_ru": "geoip:datacamp",
       "file": "geoip-datacamp.lst",
-      "count": 254,
+      "count": 251,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2971,7 +2971,7 @@
       "id": "svc_geoip-de",
       "name_ru": "geoip:de",
       "file": "geoip-de.lst",
-      "count": 61944,
+      "count": 61936,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -2993,7 +2993,7 @@
       "id": "svc_geoip-dj",
       "name_ru": "geoip:dj",
       "file": "geoip-dj.lst",
-      "count": 238,
+      "count": 240,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3004,7 +3004,7 @@
       "id": "svc_geoip-dk",
       "name_ru": "geoip:dk",
       "file": "geoip-dk.lst",
-      "count": 2115,
+      "count": 2116,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3026,7 +3026,7 @@
       "id": "svc_geoip-do",
       "name_ru": "geoip:do",
       "file": "geoip-do.lst",
-      "count": 732,
+      "count": 733,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3059,7 +3059,7 @@
       "id": "svc_geoip-ee",
       "name_ru": "geoip:ee",
       "file": "geoip-ee.lst",
-      "count": 1689,
+      "count": 1693,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3103,7 +3103,7 @@
       "id": "svc_geoip-es",
       "name_ru": "geoip:es",
       "file": "geoip-es.lst",
-      "count": 10808,
+      "count": 10819,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3125,7 +3125,7 @@
       "id": "svc_geoip-facebook",
       "name_ru": "geoip:facebook",
       "file": "geoip-facebook.lst",
-      "count": 43,
+      "count": 45,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3147,7 +3147,7 @@
       "id": "svc_geoip-fi",
       "name_ru": "geoip:fi",
       "file": "geoip-fi.lst",
-      "count": 44681,
+      "count": 44720,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3202,7 +3202,7 @@
       "id": "svc_geoip-fr",
       "name_ru": "geoip:fr",
       "file": "geoip-fr.lst",
-      "count": 13589,
+      "count": 13619,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3224,7 +3224,7 @@
       "id": "svc_geoip-gb",
       "name_ru": "geoip:gb",
       "file": "geoip-gb.lst",
-      "count": 32889,
+      "count": 33001,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3268,7 +3268,7 @@
       "id": "svc_geoip-gf",
       "name_ru": "geoip:gf",
       "file": "geoip-gf.lst",
-      "count": 97,
+      "count": 96,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3279,7 +3279,7 @@
       "id": "svc_geoip-gg",
       "name_ru": "geoip:gg",
       "file": "geoip-gg.lst",
-      "count": 103,
+      "count": 104,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3290,7 +3290,7 @@
       "id": "svc_geoip-gh",
       "name_ru": "geoip:gh",
       "file": "geoip-gh.lst",
-      "count": 299,
+      "count": 300,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3345,7 +3345,7 @@
       "id": "svc_geoip-gm",
       "name_ru": "geoip:gm",
       "file": "geoip-gm.lst",
-      "count": 132,
+      "count": 133,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3356,7 +3356,7 @@
       "id": "svc_geoip-gn",
       "name_ru": "geoip:gn",
       "file": "geoip-gn.lst",
-      "count": 140,
+      "count": 141,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3367,7 +3367,7 @@
       "id": "svc_geoip-google",
       "name_ru": "geoip:google",
       "file": "geoip-google.lst",
-      "count": 3633,
+      "count": 3628,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3378,7 +3378,7 @@
       "id": "svc_geoip-gp",
       "name_ru": "geoip:gp",
       "file": "geoip-gp.lst",
-      "count": 114,
+      "count": 124,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3422,7 +3422,7 @@
       "id": "svc_geoip-gt",
       "name_ru": "geoip:gt",
       "file": "geoip-gt.lst",
-      "count": 333,
+      "count": 334,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3455,7 +3455,7 @@
       "id": "svc_geoip-gw",
       "name_ru": "geoip:gw",
       "file": "geoip-gw.lst",
-      "count": 119,
+      "count": 120,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3488,7 +3488,7 @@
       "id": "svc_geoip-hk",
       "name_ru": "geoip:hk",
       "file": "geoip-hk.lst",
-      "count": 9884,
+      "count": 9912,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3521,7 +3521,7 @@
       "id": "svc_geoip-hr",
       "name_ru": "geoip:hr",
       "file": "geoip-hr.lst",
-      "count": 437,
+      "count": 438,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3543,7 +3543,7 @@
       "id": "svc_geoip-hu",
       "name_ru": "geoip:hu",
       "file": "geoip-hu.lst",
-      "count": 1401,
+      "count": 1404,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3554,7 +3554,7 @@
       "id": "svc_geoip-id",
       "name_ru": "geoip:id",
       "file": "geoip-id.lst",
-      "count": 5110,
+      "count": 5127,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3565,7 +3565,7 @@
       "id": "svc_geoip-ie",
       "name_ru": "geoip:ie",
       "file": "geoip-ie.lst",
-      "count": 7068,
+      "count": 7075,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3576,7 +3576,7 @@
       "id": "svc_geoip-il",
       "name_ru": "geoip:il",
       "file": "geoip-il.lst",
-      "count": 2424,
+      "count": 2432,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3587,7 +3587,7 @@
       "id": "svc_geoip-im",
       "name_ru": "geoip:im",
       "file": "geoip-im.lst",
-      "count": 274,
+      "count": 275,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3598,7 +3598,7 @@
       "id": "svc_geoip-in",
       "name_ru": "geoip:in",
       "file": "geoip-in.lst",
-      "count": 11631,
+      "count": 11644,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3620,7 +3620,7 @@
       "id": "svc_geoip-iq",
       "name_ru": "geoip:iq",
       "file": "geoip-iq.lst",
-      "count": 1200,
+      "count": 1202,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3631,7 +3631,7 @@
       "id": "svc_geoip-ir",
       "name_ru": "geoip:ir",
       "file": "geoip-ir.lst",
-      "count": 1170,
+      "count": 1171,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3642,7 +3642,7 @@
       "id": "svc_geoip-is",
       "name_ru": "geoip:is",
       "file": "geoip-is.lst",
-      "count": 747,
+      "count": 749,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3653,7 +3653,7 @@
       "id": "svc_geoip-it",
       "name_ru": "geoip:it",
       "file": "geoip-it.lst",
-      "count": 5880,
+      "count": 5885,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3664,7 +3664,7 @@
       "id": "svc_geoip-je",
       "name_ru": "geoip:je",
       "file": "geoip-je.lst",
-      "count": 147,
+      "count": 148,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3686,7 +3686,7 @@
       "id": "svc_geoip-jo",
       "name_ru": "geoip:jo",
       "file": "geoip-jo.lst",
-      "count": 295,
+      "count": 296,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3697,7 +3697,7 @@
       "id": "svc_geoip-jp",
       "name_ru": "geoip:jp",
       "file": "geoip-jp.lst",
-      "count": 16907,
+      "count": 16919,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3708,7 +3708,7 @@
       "id": "svc_geoip-ke",
       "name_ru": "geoip:ke",
       "file": "geoip-ke.lst",
-      "count": 588,
+      "count": 591,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3719,7 +3719,7 @@
       "id": "svc_geoip-kg",
       "name_ru": "geoip:kg",
       "file": "geoip-kg.lst",
-      "count": 262,
+      "count": 263,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3785,7 +3785,7 @@
       "id": "svc_geoip-kr",
       "name_ru": "geoip:kr",
       "file": "geoip-kr.lst",
-      "count": 2672,
+      "count": 2678,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3796,7 +3796,7 @@
       "id": "svc_geoip-kw",
       "name_ru": "geoip:kw",
       "file": "geoip-kw.lst",
-      "count": 769,
+      "count": 770,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3818,7 +3818,7 @@
       "id": "svc_geoip-kz",
       "name_ru": "geoip:kz",
       "file": "geoip-kz.lst",
-      "count": 1339,
+      "count": 1341,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3862,7 +3862,7 @@
       "id": "svc_geoip-li",
       "name_ru": "geoip:li",
       "file": "geoip-li.lst",
-      "count": 255,
+      "count": 256,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3884,7 +3884,7 @@
       "id": "svc_geoip-lr",
       "name_ru": "geoip:lr",
       "file": "geoip-lr.lst",
-      "count": 145,
+      "count": 146,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3917,7 +3917,7 @@
       "id": "svc_geoip-lu",
       "name_ru": "geoip:lu",
       "file": "geoip-lu.lst",
-      "count": 974,
+      "count": 975,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3950,7 +3950,7 @@
       "id": "svc_geoip-ma",
       "name_ru": "geoip:ma",
       "file": "geoip-ma.lst",
-      "count": 346,
+      "count": 347,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -3972,7 +3972,7 @@
       "id": "svc_geoip-md",
       "name_ru": "geoip:md",
       "file": "geoip-md.lst",
-      "count": 2156,
+      "count": 2145,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4203,7 +4203,7 @@
       "id": "svc_geoip-mx",
       "name_ru": "geoip:mx",
       "file": "geoip-mx.lst",
-      "count": 2559,
+      "count": 2585,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4214,7 +4214,7 @@
       "id": "svc_geoip-my",
       "name_ru": "geoip:my",
       "file": "geoip-my.lst",
-      "count": 1871,
+      "count": 1873,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4324,7 +4324,7 @@
       "id": "svc_geoip-nl",
       "name_ru": "geoip:nl",
       "file": "geoip-nl.lst",
-      "count": 159112,
+      "count": 159178,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4335,7 +4335,7 @@
       "id": "svc_geoip-no",
       "name_ru": "geoip:no",
       "file": "geoip-no.lst",
-      "count": 2197,
+      "count": 2199,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4346,7 +4346,7 @@
       "id": "svc_geoip-np",
       "name_ru": "geoip:np",
       "file": "geoip-np.lst",
-      "count": 382,
+      "count": 383,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4379,7 +4379,7 @@
       "id": "svc_geoip-nz",
       "name_ru": "geoip:nz",
       "file": "geoip-nz.lst",
-      "count": 2703,
+      "count": 2710,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4390,7 +4390,7 @@
       "id": "svc_geoip-om",
       "name_ru": "geoip:om",
       "file": "geoip-om.lst",
-      "count": 401,
+      "count": 402,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4434,7 +4434,7 @@
       "id": "svc_geoip-pe",
       "name_ru": "geoip:pe",
       "file": "geoip-pe.lst",
-      "count": 1097,
+      "count": 1098,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4467,7 +4467,7 @@
       "id": "svc_geoip-ph",
       "name_ru": "geoip:ph",
       "file": "geoip-ph.lst",
-      "count": 1575,
+      "count": 1706,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4478,7 +4478,7 @@
       "id": "svc_geoip-pk",
       "name_ru": "geoip:pk",
       "file": "geoip-pk.lst",
-      "count": 822,
+      "count": 823,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4489,7 +4489,7 @@
       "id": "svc_geoip-pl",
       "name_ru": "geoip:pl",
       "file": "geoip-pl.lst",
-      "count": 8342,
+      "count": 8240,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4533,7 +4533,7 @@
       "id": "svc_geoip-pr",
       "name_ru": "geoip:pr",
       "file": "geoip-pr.lst",
-      "count": 961,
+      "count": 957,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4555,7 +4555,7 @@
       "id": "svc_geoip-ps",
       "name_ru": "geoip:ps",
       "file": "geoip-ps.lst",
-      "count": 331,
+      "count": 330,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4566,7 +4566,7 @@
       "id": "svc_geoip-pt",
       "name_ru": "geoip:pt",
       "file": "geoip-pt.lst",
-      "count": 2354,
+      "count": 2355,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4588,7 +4588,7 @@
       "id": "svc_geoip-py",
       "name_ru": "geoip:py",
       "file": "geoip-py.lst",
-      "count": 286,
+      "count": 285,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4599,7 +4599,7 @@
       "id": "svc_geoip-qa",
       "name_ru": "geoip:qa",
       "file": "geoip-qa.lst",
-      "count": 426,
+      "count": 427,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4610,7 +4610,7 @@
       "id": "svc_geoip-re",
       "name_ru": "geoip:re",
       "file": "geoip-re.lst",
-      "count": 168,
+      "count": 158,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4632,7 +4632,7 @@
       "id": "svc_geoip-ro",
       "name_ru": "geoip:ro",
       "file": "geoip-ro.lst",
-      "count": 2228,
+      "count": 2238,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4665,7 +4665,7 @@
       "id": "svc_geoip-ru",
       "name_ru": "geoip:ru",
       "file": "geoip-ru.lst",
-      "count": 17707,
+      "count": 17733,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4687,7 +4687,7 @@
       "id": "svc_geoip-sa",
       "name_ru": "geoip:sa",
       "file": "geoip-sa.lst",
-      "count": 939,
+      "count": 941,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4709,7 +4709,7 @@
       "id": "svc_geoip-sc",
       "name_ru": "geoip:sc",
       "file": "geoip-sc.lst",
-      "count": 3322,
+      "count": 3314,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4753,7 +4753,7 @@
       "id": "svc_geoip-se",
       "name_ru": "geoip:se",
       "file": "geoip-se.lst",
-      "count": 7223,
+      "count": 7594,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4764,7 +4764,7 @@
       "id": "svc_geoip-sg",
       "name_ru": "geoip:sg",
       "file": "geoip-sg.lst",
-      "count": 55218,
+      "count": 58205,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4808,7 +4808,7 @@
       "id": "svc_geoip-sk",
       "name_ru": "geoip:sk",
       "file": "geoip-sk.lst",
-      "count": 1082,
+      "count": 912,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4819,7 +4819,7 @@
       "id": "svc_geoip-sl",
       "name_ru": "geoip:sl",
       "file": "geoip-sl.lst",
-      "count": 129,
+      "count": 130,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4841,7 +4841,7 @@
       "id": "svc_geoip-sn",
       "name_ru": "geoip:sn",
       "file": "geoip-sn.lst",
-      "count": 161,
+      "count": 163,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -4896,7 +4896,7 @@
       "id": "svc_geoip-st",
       "name_ru": "geoip:st",
       "file": "geoip-st.lst",
-      "count": 104,
+      "count": 105,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5006,7 +5006,7 @@
       "id": "svc_geoip-th",
       "name_ru": "geoip:th",
       "file": "geoip-th.lst",
-      "count": 1973,
+      "count": 1976,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5017,7 +5017,7 @@
       "id": "svc_geoip-tj",
       "name_ru": "geoip:tj",
       "file": "geoip-tj.lst",
-      "count": 214,
+      "count": 216,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5083,7 +5083,7 @@
       "id": "svc_geoip-tr",
       "name_ru": "geoip:tr",
       "file": "geoip-tr.lst",
-      "count": 3692,
+      "count": 4320,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5116,7 +5116,7 @@
       "id": "svc_geoip-tw",
       "name_ru": "geoip:tw",
       "file": "geoip-tw.lst",
-      "count": 3524,
+      "count": 3530,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5149,7 +5149,7 @@
       "id": "svc_geoip-ua",
       "name_ru": "geoip:ua",
       "file": "geoip-ua.lst",
-      "count": 3709,
+      "count": 3710,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5171,7 +5171,7 @@
       "id": "svc_geoip-ug",
       "name_ru": "geoip:ug",
       "file": "geoip-ug.lst",
-      "count": 249,
+      "count": 250,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5193,7 +5193,7 @@
       "id": "svc_geoip-us",
       "name_ru": "geoip:us",
       "file": "geoip-us.lst",
-      "count": 208642,
+      "count": 206115,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5281,7 +5281,7 @@
       "id": "svc_geoip-vg",
       "name_ru": "geoip:vg",
       "file": "geoip-vg.lst",
-      "count": 483,
+      "count": 480,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5303,7 +5303,7 @@
       "id": "svc_geoip-vn",
       "name_ru": "geoip:vn",
       "file": "geoip-vn.lst",
-      "count": 1860,
+      "count": 1864,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -5391,7 +5391,7 @@
       "id": "svc_geoip-za",
       "name_ru": "geoip:za",
       "file": "geoip-za.lst",
-      "count": 2714,
+      "count": 2252,
       "default_on": false,
       "kind": "domains",
       "same_as_ip": [
@@ -6112,7 +6112,7 @@
       "id": "geosite-apple-music",
       "name_ru": "geosite:apple-music",
       "file": "geosite-apple-music.lst",
-      "count": 17,
+      "count": 18,
       "default_on": false,
       "kind": "domains"
     },
@@ -6152,7 +6152,7 @@
       "id": "geosite-apple",
       "name_ru": "geosite:apple",
       "file": "geosite-apple.lst",
-      "count": 1579,
+      "count": 1581,
       "default_on": false,
       "kind": "domains"
     },
@@ -7192,7 +7192,7 @@
       "id": "geosite-category-companies",
       "name_ru": "geosite:category-companies",
       "file": "geosite-category-companies.lst",
-      "count": 8116,
+      "count": 8118,
       "default_on": false,
       "kind": "domains"
     },
@@ -7304,7 +7304,7 @@
       "id": "geosite-category-entertainment",
       "name_ru": "geosite:category-entertainment",
       "file": "geosite-category-entertainment.lst",
-      "count": 2100,
+      "count": 2102,
       "default_on": false,
       "kind": "domains"
     },
@@ -9768,7 +9768,7 @@
       "id": "geosite-gfw",
       "name_ru": "geosite:gfw",
       "file": "geosite-gfw.lst",
-      "count": 4258,
+      "count": 4259,
       "default_on": false,
       "kind": "domains"
     },
@@ -11000,7 +11000,7 @@
       "id": "geosite-itunes",
       "name_ru": "geosite:itunes",
       "file": "geosite-itunes.lst",
-      "count": 92,
+      "count": 93,
       "default_on": false,
       "kind": "domains"
     },
